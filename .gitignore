@@ -1,0 +1,22 @@
+# Build output
+/out/
+/out_test/
+
+# Du lieu runtime (tao khi chay)
+/data/
+/history/game-history.xml
+
+# Log / pid tam
+*.log
+*.pid
+sources.txt
+
+# Thu muc phien lam viec cua Claude Code (khong cong khai)
+/.claude/
+
+# He dieu hanh / IDE
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+*.iml
